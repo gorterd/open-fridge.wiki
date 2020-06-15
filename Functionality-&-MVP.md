@@ -1,13 +1,13 @@
 ## Functionality & MVP
 
-*. 1. Push to Heroku
-*. 2. User Auth
+* 1. Push to Heroku
+* 2. User Auth
     * Users can register, login, and logout
     * Certain functionality, such as pinning or uploading recipes, only available when logged in
     * Users can openly browse recipes when not logged in
-*. 3. Search recipes by ingredients (grocery left-overs)
-*. 4. Logged in users can pin/save recipe to their profile (as well as add in their own notes)
-*. 5. Logged in users can also comment on recipes (2 types: regular comments & suggestion comments)
-*. 6. Readme
+* 3. Search recipes by ingredients (grocery left-overs)
+* 4. Logged in users can pin/save recipe to their profile (as well as add in their own notes)
+* 5. Logged in users can also comment on recipes (2 types: regular comments & suggestion comments)
+* 6. Readme
 * Bonus: Upvoting and downvoting recipes
 * Bonus: Extra filtering, such as by dietary ingredient, restrictions, time of day
