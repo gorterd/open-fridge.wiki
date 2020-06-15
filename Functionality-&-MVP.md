@@ -13,4 +13,4 @@
 * ### Readme
 * ### Bonus: Upvoting and downvoting recipes
     * Ranking recipes based on number of pins / likes
-* ### Bonus: Extra filtering, such as by dietary restrictions, time of day
+* ### Bonus: Extra filtering, such as by dietary restrictions, time of day, other tags
