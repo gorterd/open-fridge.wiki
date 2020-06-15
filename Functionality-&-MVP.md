@@ -6,7 +6,8 @@
     * Certain functionality, such as pinning or uploading recipes, only available when logged in
     * Users can openly browse recipes when not logged in
 * ### Search recipes by ingredients (grocery left-overs)
-* ### Logged in users can pin/save recipe to their profile (as well as add in their own notes)
+* ### Logged in users can pin/save recipe to their profile 
+    * Users can also add in their own notes
 * ### Logged in users can also comment on recipes 
     * (2 types: regular comments & suggestion comments)
 * ### Readme
