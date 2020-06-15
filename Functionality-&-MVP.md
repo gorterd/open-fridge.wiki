@@ -5,6 +5,9 @@
     * Users can register, login, and logout
     * Certain functionality, such as pinning or uploading recipes, only available when logged in
     * Users can openly browse recipes when not logged in
+* ### Recipes
+    * Users can view recipes
+    * Users can upload their own recipes
 * ### Search recipes by ingredients (grocery left-overs)
 * ### Logged in users can pin/save recipe to their profile 
     * Users can also add in their own notes / annotations
